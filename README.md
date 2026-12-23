@@ -1,101 +1,83 @@
-<h1>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Sina Amareh, backend and AI engineer. Drawing: a request fails on two providers, reroutes, and gets its answer from the third.">
-  </picture>
-</h1>
+<p>
+  <a href="https://sinaamareh.ir">
+    <picture>
+      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+      <source media="(min-width: 900px)" srcset="assets/hero-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
+      <img src="assets/hero-phone-light.svg" width="100%" alt="Sina Amareh, backend and AI engineer">
+    </picture>
+  </a>
+</p>
 
-I build backend services and LLM applications that keep working when a provider goes down or the model gets it wrong. Mostly Python: FastAPI and Django on PostgreSQL and Redis, with the tests to prove it.
+### I build with AI agents, and I answer for every line.
 
-Right now I evaluate frontier models at Mercor and build PremShop, alongside an M.Sc. in Software Engineering. **I'm open to backend and AI engineering roles**, remote from Tehran (UTC+3:30).
+I take products from an idea to something people can use: the data, the API, the AI, the interface, and the tests that hold it together. AI coding agents are part of how I work, and I'm happy to say so. What makes the result professional is the process around them: a clear brief, an independent review, and proof before anything ships.
+
+I evaluate frontier AI models at Mercor, build PremShop, and study for an M.Sc. in Software Engineering. **I'm open to backend and AI engineering roles**, remote from Tehran (UTC+3:30).
 
 **[Portfolio](https://sinaamareh.ir)** &nbsp;·&nbsp; [Résumé](https://sinaamareh.ir/resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/sina-amare-909987286/) &nbsp;·&nbsp; [Email](mailto:sinaamareh0263@gmail.com)
 
+## How I work
+
+<p>
+  <a href="WORKFLOW.md">
+    <picture>
+      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
+      <source media="(min-width: 900px)" srcset="assets/workflow-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-phone-dark.svg">
+      <img src="assets/workflow-phone-light.svg" width="100%" alt="One example change, from brief to merge. I approve the brief. An agent builds it on its own branch, tests first. Automatic checks pass. A second agent finds a fault, the fault is fixed and proven, and the change merges.">
+    </picture>
+  </a>
+</p>
+
+- **I decide, agents build.** Work starts with a short written brief and my go.
+- **Nobody reviews their own work.** A second agent, with no part in the build, tries to break it.
+- **Proof, not promises.** Done means green checks on the exact commit, and a result I can see working.
+- **More risk, more care.** Anything near money, sign-in or personal data waits until I have read the review.
+- **Mistakes become rules.** What goes wrong once becomes a rule, or better, an automatic check.
+
+I build PremShop this way: more than 150 pull requests merged between October and December 2026, [every one with green checks](https://github.com/Sina-Amare/premshop/pulls?q=is%3Apr+is%3Amerged).
+
+**[The whole workflow, step by step](WORKFLOW.md)**
+
 ## Selected work
 
-<a href="https://github.com/Sina-Amare/premshop"><img align="right" width="340" src="assets/premshop.webp" alt="PremShop storefront in Persian, right to left: a headline, a grid of services and current offers"></a>
+<p>
+  <a href="https://sinaamareh.ir/projects">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (min-width: 900px)" srcset="assets/work-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/work-phone-still.webp">
+      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/work-dark.webp">
+      <source media="(min-width: 900px)" srcset="assets/work-light.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/work-phone-dark.webp">
+      <img src="assets/work-phone-light.webp" width="100%" alt="Screens from seven projects, one after another: PremShop, sinaamareh.ir, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
+    </picture>
+  </a>
+</p>
 
-### [PremShop](https://github.com/Sina-Amare/premshop)
+- **[PremShop](https://github.com/Sina-Amare/premshop)**: an online shop for digital subscriptions, in Persian. Getting ready for launch.
+- **[sinaamareh.ir](https://github.com/Sina-Amare/ai-portfolio)**: my portfolio, with an AI assistant that answers questions about my work. [Ask it](https://sinaamareh.ir)
+- **[ScrapeGPT](https://github.com/Sina-Amare/scrape-gpt)**: turns web pages into clean tables. AI suggests what to extract, you approve it.
+- **[RubricEval](https://github.com/Sina-Amare/rubric-eval)**: reviews code against a rubric and shows the evidence behind every score.
+- **[Aigram](https://github.com/Sina-Amare/aigram)**: your own Telegram, with an AI co-pilot beside every chat.
+- **[PromptAmp](https://github.com/Sina-Amare/promptamp)**: a browser extension that turns a rough draft into a clear prompt. [Firefox add-on](https://addons.mozilla.org/firefox/addon/promptamp-ai-prompt-enhancer/)
+- **[Pooya Workshop](https://github.com/Sina-Amare/pooya-workshop)**: a Persian website and admin panel for a cabinet maker. [Live site](https://pooya-choob.vercel.app)
 
-A Persian online shop for digital subscriptions, built to handle real money and other people's credentials. Checkout is one idempotent transaction, deliveries are encrypted and open only with a one-time code, and CI rehearses the deploy, the rollback and the restore. 3,000+ tests. Pre-launch.
-
-`Django` `PostgreSQL` `Redis` `Huey` `Docker`
-
-<br clear="right">
-
-<a href="https://sinaamareh.ir"><img align="right" width="340" src="assets/portfolio.webp" alt="Portfolio home page: the headline Ask me anything about my work, above a chat box"></a>
-
-### [sinaamareh.ir](https://github.com/Sina-Amare/ai-portfolio)
-
-My portfolio is a RAG chatbot that answers from my real CV and projects, in English and Persian. It fails over across three providers, refuses off-topic questions without calling an LLM, and is tested against 174 adversarial prompts. [Ask it something.](https://sinaamareh.ir)
-
-`Next.js` `TypeScript` `Vercel AI SDK` `Gemini` `Groq`
-
-<br clear="right">
-
-<a href="https://github.com/Sina-Amare/scrape-gpt"><img align="right" width="340" src="assets/scrapegpt.webp" alt="ScrapeGPT results screen: a table of extracted records with CSV export and a download button"></a>
-
-### [ScrapeGPT](https://github.com/Sina-Amare/scrape-gpt)
-
-Self-hosted web data extraction. An LLM proposes the fields and selectors; the app checks each one against the real page, relaxes the ones that miss, then crawls and exports clean CSV, JSON or XLSX. 700+ tests.
-
-`FastAPI` `PostgreSQL` `LiteLLM` `Playwright` `React`
-
-<br clear="right">
-
-<a href="https://github.com/Sina-Amare/rubric-eval"><img align="right" width="340" src="assets/rubriceval.webp" alt="RubricEval result: an accept verdict with a score per criterion and the cited lines of code"></a>
-
-### [RubricEval](https://github.com/Sina-Amare/rubric-eval)
-
-Code review by rubric, made reproducible. The LLM grades one criterion at a time and has to cite the code; every citation is checked against the real file, and a plain function makes the accept, review or reject call.
-
-`FastAPI` `SQLAlchemy` `LiteLLM` `Next.js`
-
-<br clear="right">
-
-<a href="https://github.com/Sina-Amare/aigram"><img align="right" width="340" src="assets/aigram.webp" alt="Aigram: a Telegram conversation on the left and a side panel with AI results on the right"></a>
-
-### [Aigram](https://github.com/Sina-Amare/aigram)
-
-Your own Telegram account as a self-hosted, installable messenger, with an AI co-pilot in every chat: summarize, translate, ask, generate images, transcribe voice. AI output stays in a side panel until you choose to send it.
-
-`Python` `Telethon` `FastAPI` `PWA`
-
-<br clear="right">
-
-<a href="https://github.com/Sina-Amare/promptamp"><img align="right" width="340" src="assets/promptamp.webp" alt="PromptAmp: two rough drafts, one in English and one in Persian, each beside the prompt it becomes"></a>
-
-### [PromptAmp](https://github.com/Sina-Amare/promptamp)
-
-A browser extension that turns a rough draft into an engineered prompt inside any text field, with your own API key. No backend, no telemetry. [Live on Firefox Add-ons.](https://addons.mozilla.org/firefox/addon/promptamp-ai-prompt-enhancer/)
-
-`TypeScript` `WXT` `Manifest V3`
-
-<br clear="right">
-
-### Also
-
-- Two private workplace agents, designed and built end to end: one turns social feeds into source-linked briefs, the other turns department data into reports a manager can correct. [How they work](https://sinaamareh.ir/projects)
-- [Pooya Workshop](https://github.com/Sina-Amare/pooya-workshop), a Persian portfolio site with its own admin panel for a cabinet maker. [Live site](https://pooya-choob.vercel.app)
-
-## How I build
-
-- **The model proposes, code decides.** RubricEval's verdict comes from [a pure function](https://github.com/Sina-Amare/rubric-eval/blob/main/backend/app/engine/policy.py), never from the LLM.
-- **Providers fail, so plan the next one.** My chatbot walks [a ladder of providers, models and keys](https://github.com/Sina-Amare/ai-portfolio/blob/main/lib/rag/providers.ts) until one answers.
-- **Safe by default.** ScrapeGPT [checks every redirect and the address it really connected to](https://github.com/Sina-Amare/scrape-gpt/blob/main/app/services/url_validator.py), a guard against SSRF and DNS rebinding.
-- **Rehearse the bad day.** PremShop's CI [deploys a broken image on purpose](https://github.com/Sina-Amare/premshop/blob/main/deploy/rehearse.sh) and proves the shop comes back by itself.
+I also built two private workplace agents: one turns social feeds into sourced briefs, the other turns department data into reports. [Read about them](https://sinaamareh.ir/projects)
 
 ## Experience
 
 **Mercor** · AI Training & Evaluation, contract · Apr 2026 – present<br>
-Adversarial evaluation of frontier LLMs: I design tasks that strong models fail, each with a verified answer and a scoring rubric.
+I design tasks that strong AI models fail, each with a verified answer and a scoring rubric.
 
 **Dekamond** · Software Developer · 2025, 6&nbsp;months<br>
-Built LangGraph and RAG workflows behind FastAPI for Kaleri.ai, and cut LLM running costs by about 70% with routing, caching and prompt work.
+I built AI and automation features for Kaleri.ai and cut its LLM running costs by about 70%.
+
+> "Never had to explain something twice. Never came back empty-handed. Your biggest strength? Being a problem solver."<br>
+> My employer at Dekamond
 
 **Arnikup** · Django Developer · 2024, 6&nbsp;months<br>
-Built REST APIs for a food-delivery platform with Django REST Framework, PostgreSQL, Celery and Redis.
+I built the APIs behind a food-delivery platform, in a team of five.
 
 **Education**<br>
 M.Sc. Software Engineering, Islamic Azad University, Science and Research Branch, 2025 – present<br>
@@ -103,8 +85,21 @@ B.Sc. Computer Science, University of Guilan, 2020 – 2024
 
 ## Stack
 
-**Backend** &nbsp; Python, FastAPI, Django/DRF, Celery, SQLAlchemy, Alembic<br>
-**AI / LLM** &nbsp; RAG, LangGraph, MCP, LiteLLM, LLM evaluation, multi-provider failover<br>
-**Data and infra** &nbsp; PostgreSQL, Redis, Docker, Linux, GitHub Actions<br>
-**Testing** &nbsp; pytest, Playwright, Vitest<br>
-**Frontend** &nbsp; TypeScript, React, Next.js
+**Backend** &nbsp; Python, FastAPI, Django, PostgreSQL, Redis, Celery<br>
+**AI** &nbsp; RAG, LangGraph, MCP, LLM evaluation<br>
+**Coding agents** &nbsp; Claude Code, Codex, Cursor, Antigravity<br>
+**Frontend** &nbsp; TypeScript, React, Next.js<br>
+**Testing and delivery** &nbsp; pytest, Playwright, Docker, Linux, GitHub Actions
+
+<br>
+
+<p>
+  <a href="mailto:sinaamareh0263@gmail.com">
+    <picture>
+      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
+      <source media="(min-width: 900px)" srcset="assets/contact-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/contact-phone-dark.svg">
+      <img src="assets/contact-phone-light.svg" width="100%" alt="Open to backend and AI roles. Email sinaamareh0263@gmail.com. Remote from Tehran, UTC+3:30.">
+    </picture>
+  </a>
+</p>
