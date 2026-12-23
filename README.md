@@ -4,7 +4,7 @@
       <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-dark.svg">
       <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-phone-dark.svg">
-      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-phone-light.svg" width="100%" alt="Sina Amareh, backend and AI engineer">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-phone-light.svg" width="100%" alt="Sina Amareh, backend and AI engineer. An idea splits into data, API, AI and interface. Each part passes its tests, and together they become something people can use.">
     </picture>
   </a>
 </p>
