@@ -1,10 +1,10 @@
 <p>
   <a href="https://sinaamareh.ir">
     <picture>
-      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-      <source media="(min-width: 900px)" srcset="assets/hero-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
-      <img src="assets/hero-phone-light.svg" width="100%" alt="Sina Amareh, backend and AI engineer">
+      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-dark.svg">
+      <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-phone-dark.svg">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-phone-light.svg" width="100%" alt="Sina Amareh, backend and AI engineer">
     </picture>
   </a>
 </p>
@@ -20,12 +20,12 @@ I evaluate frontier AI models at Mercor, build PremShop, and study for an M.Sc. 
 ## How I work
 
 <p>
-  <a href="WORKFLOW.md">
+  <a href="https://github.com/Sina-Amare/Sina-Amare/blob/main/WORKFLOW.md">
     <picture>
-      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
-      <source media="(min-width: 900px)" srcset="assets/workflow-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-phone-dark.svg">
-      <img src="assets/workflow-phone-light.svg" width="100%" alt="One example change, from brief to merge. I approve the brief. An agent builds it on its own branch, tests first. Automatic checks pass. A second agent finds a fault, the fault is fixed and proven, and the change merges.">
+      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-dark.svg">
+      <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-phone-dark.svg">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-phone-light.svg" width="100%" alt="One example change, from brief to merge. I approve the brief. An agent builds it on its own branch, tests first. Automatic checks pass. A second agent finds a fault, the fault is fixed and proven, and the change merges.">
     </picture>
   </a>
 </p>
@@ -38,19 +38,19 @@ I evaluate frontier AI models at Mercor, build PremShop, and study for an M.Sc. 
 
 I build PremShop this way: more than 150 pull requests merged between October and December 2026, [every one with green checks](https://github.com/Sina-Amare/premshop/pulls?q=is%3Apr+is%3Amerged).
 
-**[The whole workflow, step by step](WORKFLOW.md)**
+**[The whole workflow, step by step](https://github.com/Sina-Amare/Sina-Amare/blob/main/WORKFLOW.md)**
 
 ## Selected work
 
 <p>
   <a href="https://sinaamareh.ir/projects">
     <picture>
-      <source media="(prefers-reduced-motion: reduce) and (min-width: 900px)" srcset="assets/work-still.webp">
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/work-phone-still.webp">
-      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/work-dark.webp">
-      <source media="(min-width: 900px)" srcset="assets/work-light.webp">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/work-phone-dark.webp">
-      <img src="assets/work-phone-light.webp" width="100%" alt="Screens from seven projects, one after another: PremShop, sinaamareh.ir, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
+      <source media="(prefers-reduced-motion: reduce) and (min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-still.webp">
+      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-dark.webp">
+      <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-light.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-dark.webp">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp" width="100%" alt="Screens from seven projects, one after another: PremShop, sinaamareh.ir, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
     </picture>
   </a>
 </p>
@@ -96,10 +96,10 @@ B.Sc. Computer Science, University of Guilan, 2020 – 2024
 <p>
   <a href="mailto:sinaamareh0263@gmail.com">
     <picture>
-      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
-      <source media="(min-width: 900px)" srcset="assets/contact-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/contact-phone-dark.svg">
-      <img src="assets/contact-phone-light.svg" width="100%" alt="Open to backend and AI roles. Email sinaamareh0263@gmail.com. Remote from Tehran, UTC+3:30.">
+      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-dark.svg">
+      <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-phone-dark.svg">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-phone-light.svg" width="100%" alt="Open to backend and AI roles. Email sinaamareh0263@gmail.com. Remote from Tehran, UTC+3:30.">
     </picture>
   </a>
 </p>

@@ -10,7 +10,7 @@ This page is the public summary. The full version is private: a working agreemen
 | :--- | :--- |
 | **Me** | I decide what gets built, in what order, and when it is done. |
 | **Builder** | Writes the brief, then the tests, then the code. |
-| **Reviewer** | A fresh agent with no part in the build. It checks the change against what was agreed and tries to break it. |
+| **Reviewer** | A fresh agent with no part in the build. It reads the brief before I say go, then checks the change against it and tries to break it. |
 | **Overseer** | Called in when the stakes are high, or when builder and reviewer still disagree. I can overrule it. |
 
 ## The path of one change
@@ -18,7 +18,7 @@ This page is the public summary. The full version is private: a working agreemen
 1. **Brief.** Before any code, the agent explains the change in plain language: the goal, what it touches, the risks, the tests it will write first, and how we will know it is done.
 2. **Go.** I say go, in words. Silence or enthusiasm does not count.
 3. **Build.** The tests come first and have to fail for the right reason. Then comes the code, on its own branch. New ideas go on a list, not into the branch.
-4. **Checks.** Formatting, types, tests, security and a production build run on the exact commit. A pass on one machine is evidence. The pipeline gives the verdict.
+4. **Checks.** Formatting, types, tests, security and a production build run on the exact commit, in under ten minutes. A pass on one machine is evidence. The pipeline gives the verdict.
 5. **Review.** Findings come back as one numbered list. Each one says where it breaks, how to trigger it, what it costs, and the smallest fix.
 6. **Fix.** Show the failure first, then the same check passing.
 7. **Ship.** Green checks and a clear review merge the change. If it touches money, sign-in or other people's data, it also waits until I have read the review.
