@@ -1,9 +1,14 @@
+<!--
+Picture rules: with a fixed GitHub theme, GitHub's script turns any rule containing "prefers-color-scheme: dark" into "always"
+and drops its other conditions. So that exact text stands alone, the phone rules spell it differently, and the motion rules never use it.
+-->
 <p>
   <a href="https://sinaamareh.ir">
     <picture>
-      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-dark.svg">
+      <source media="(max-width: 899.98px) and (PREFERS-COLOR-SCHEME:DARK)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-phone-dark.svg">
+      <source media="(max-width: 899.98px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-phone-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-dark.svg">
       <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-phone-dark.svg">
       <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/hero-phone-light.svg" width="100%" alt="Sina Amareh, backend and AI engineer. An idea splits into data, API, AI and interface. Each part passes its tests, and together they become something people can use.">
     </picture>
   </a>
@@ -27,13 +32,12 @@ I take products from an idea to something people can use: the data, the API, the
 <p>
   <a href="https://sinaamareh.ir/projects">
     <picture>
-      <source media="(prefers-reduced-motion: reduce) and (min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-still.webp">
-      <source media="(prefers-reduced-motion: reduce) and (min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-still-light.webp">
-      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-still.webp">
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-still-light.webp">
-      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-dark.webp">
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 899.98px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-still.webp">
+      <source media="(max-width: 899.98px) and (PREFERS-COLOR-SCHEME:DARK)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-dark.webp">
+      <source media="(max-width: 899.98px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-dark.webp">
       <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-light.webp">
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-dark.webp">
       <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp" width="100%" alt="Screens from eight projects: PremShop, sinaamareh.ir, For You, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
     </picture>
   </a>
@@ -69,9 +73,10 @@ I take products from an idea to something people can use: the data, the API, the
 <p>
   <a href="https://github.com/Sina-Amare/Sina-Amare/blob/main/WORKFLOW.md">
     <picture>
-      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-dark.svg">
+      <source media="(max-width: 899.98px) and (PREFERS-COLOR-SCHEME:DARK)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-phone-dark.svg">
+      <source media="(max-width: 899.98px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-phone-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-dark.svg">
       <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-phone-dark.svg">
       <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-phone-light.svg" width="100%" alt="One example change, from brief to merge. I approve the brief. An agent builds it on its own branch, tests first, and automatic checks run. A second agent finds a fault, so it is fixed and every check runs again. The change touches payments, so it waits until I have read the review, and then it merges.">
     </picture>
   </a>
@@ -92,9 +97,10 @@ PremShop is built this way: more than 150 pull requests merged between October a
 <p>
   <a href="https://sinaamareh.ir/resume.pdf">
     <picture>
-      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-dark.svg">
+      <source media="(max-width: 899.98px) and (PREFERS-COLOR-SCHEME:DARK)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-phone-dark.svg">
+      <source media="(max-width: 899.98px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-phone-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-dark.svg">
       <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-phone-dark.svg">
       <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-phone-light.svg" width="100%" alt="Three things now, room for one more. A timeline drawn as branches. Finished: B.Sc. in Computer Science, 2020 to 2024; Django developer at Arnikup, 2024; software developer at Dekamond, 2025. Running now: M.Sc. in Software Engineering, since 2025; AI evaluation at Mercor, since 2026; my own business, PremShop, since 2026. One branch is free for your project.">
     </picture>
   </a>
@@ -182,9 +188,10 @@ PremShop is built this way: more than 150 pull requests merged between October a
 <p>
   <a href="mailto:sinaamareh0263@gmail.com">
     <picture>
-      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-dark.svg">
+      <source media="(max-width: 899.98px) and (PREFERS-COLOR-SCHEME:DARK)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-phone-dark.svg">
+      <source media="(max-width: 899.98px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-phone-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-dark.svg">
       <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-phone-dark.svg">
       <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-phone-light.svg" width="100%" alt="Open to backend and AI work. Email sinaamareh0263@gmail.com. Remote from Tehran, UTC+3:30.">
     </picture>
   </a>
