@@ -14,7 +14,7 @@ Right now I evaluate frontier models at Mercor and build PremShop, alongside an 
 
 ## Selected work
 
-<a href="https://github.com/Sina-Amare/premshop"><img align="right" width="340" vspace="8" src="assets/premshop.webp" alt="PremShop storefront in Persian, right to left: a headline, a grid of services and current offers"></a>
+<a href="https://github.com/Sina-Amare/premshop"><img align="right" width="340" src="assets/premshop.webp" alt="PremShop storefront in Persian, right to left: a headline, a grid of services and current offers"></a>
 
 ### [PremShop](https://github.com/Sina-Amare/premshop)
 
@@ -24,7 +24,7 @@ A Persian online shop for digital subscriptions, built to handle real money and 
 
 <br clear="right">
 
-<a href="https://sinaamareh.ir"><img align="right" width="340" vspace="8" src="assets/portfolio.webp" alt="Portfolio home page: the headline Ask me anything about my work, above a chat box"></a>
+<a href="https://sinaamareh.ir"><img align="right" width="340" src="assets/portfolio.webp" alt="Portfolio home page: the headline Ask me anything about my work, above a chat box"></a>
 
 ### [sinaamareh.ir](https://github.com/Sina-Amare/ai-portfolio)
 
@@ -34,7 +34,7 @@ My portfolio is a RAG chatbot that answers from my real CV and projects, in Engl
 
 <br clear="right">
 
-<a href="https://github.com/Sina-Amare/scrape-gpt"><img align="right" width="340" vspace="8" src="assets/scrapegpt.webp" alt="ScrapeGPT results screen: a table of extracted records with CSV export and a download button"></a>
+<a href="https://github.com/Sina-Amare/scrape-gpt"><img align="right" width="340" src="assets/scrapegpt.webp" alt="ScrapeGPT results screen: a table of extracted records with CSV export and a download button"></a>
 
 ### [ScrapeGPT](https://github.com/Sina-Amare/scrape-gpt)
 
@@ -44,7 +44,7 @@ Self-hosted web data extraction. An LLM proposes the fields and selectors; the a
 
 <br clear="right">
 
-<a href="https://github.com/Sina-Amare/rubric-eval"><img align="right" width="340" vspace="8" src="assets/rubriceval.webp" alt="RubricEval result: an accept verdict with a score per criterion and the cited lines of code"></a>
+<a href="https://github.com/Sina-Amare/rubric-eval"><img align="right" width="340" src="assets/rubriceval.webp" alt="RubricEval result: an accept verdict with a score per criterion and the cited lines of code"></a>
 
 ### [RubricEval](https://github.com/Sina-Amare/rubric-eval)
 
@@ -54,7 +54,7 @@ Code review by rubric, made reproducible. The LLM grades one criterion at a time
 
 <br clear="right">
 
-<a href="https://github.com/Sina-Amare/aigram"><img align="right" width="340" vspace="8" src="assets/aigram.webp" alt="Aigram: a Telegram conversation on the left and a side panel with AI results on the right"></a>
+<a href="https://github.com/Sina-Amare/aigram"><img align="right" width="340" src="assets/aigram.webp" alt="Aigram: a Telegram conversation on the left and a side panel with AI results on the right"></a>
 
 ### [Aigram](https://github.com/Sina-Amare/aigram)
 
@@ -64,7 +64,7 @@ Your own Telegram account as a self-hosted, installable messenger, with an AI co
 
 <br clear="right">
 
-<a href="https://github.com/Sina-Amare/promptamp"><img align="right" width="340" vspace="8" src="assets/promptamp.webp" alt="PromptAmp: two rough drafts, one in English and one in Persian, each beside the prompt it becomes"></a>
+<a href="https://github.com/Sina-Amare/promptamp"><img align="right" width="340" src="assets/promptamp.webp" alt="PromptAmp: two rough drafts, one in English and one in Persian, each beside the prompt it becomes"></a>
 
 ### [PromptAmp](https://github.com/Sina-Amare/promptamp)
 
