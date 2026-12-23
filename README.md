@@ -53,7 +53,7 @@ I build PremShop this way: more than 150 pull requests merged between October an
       <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp" width="100%" alt="Screens from seven projects, one after another: PremShop, sinaamareh.ir, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
     </picture>
   </a>
-  <br><sub>Real product screens, with sample data in Aigram.</sub>
+  <br><sub>Real product screens, with sample data in Aigram and a saved example in PromptAmp.</sub>
 </p>
 
 - **[PremShop](https://github.com/Sina-Amare/premshop)**: an online shop for digital subscriptions, in Persian. Getting ready for launch.
