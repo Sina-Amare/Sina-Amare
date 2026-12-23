@@ -83,7 +83,7 @@ I take products from an idea to something people can use: the data, the API, the
 - **Risky changes wait for me.** When money, sign-in or personal data is involved, I read the review first.
 - **Mistakes become rules.** What goes wrong once becomes a rule, or better, an automatic check.
 
-PremShop is built this way: more than 150 pull requests merged between October and December 2026, [every one with green checks](https://github.com/Sina-Amare/premshop/pulls?q=is%3Apr+is%3Amerged).
+PremShop is built this way: more than 150 pull requests merged between October and December 2026, [every one with green checks](https://github.com/Sina-Amare/premshop/pulls?q=is%3Apr+is%3Amerged). In [this one](https://github.com/Sina-Amare/premshop/pull/59), I picked four findings from a review, and each was fixed in its own commit.
 
 **[The whole workflow, step by step](https://github.com/Sina-Amare/Sina-Amare/blob/main/WORKFLOW.md)**
 
