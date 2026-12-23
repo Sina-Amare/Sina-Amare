@@ -16,9 +16,9 @@ I take products from an idea to something people can use: the data, the API, the
 #### What I'm doing now
 
 - **AI evaluation at Mercor.** Project by project, I find where strong AI models still fail.
-- **My own business, PremShop.** Digital subscriptions and gift cards. I built it from zero and run all of it.
+- **My own business, PremShop.** Digital subscriptions. I built it from zero and run all of it. Launch is next.
 - **M.Sc. in Software Engineering.** In progress since 2025.
-- **Time for more.** I'm open to backend and AI projects and roles, remote from Tehran (UTC+3:30).
+- **Open to new work.** I have time for backend and AI projects and roles, remote from Tehran (UTC+3:30).
 
 **[Portfolio](https://sinaamareh.ir)** &nbsp;·&nbsp; [Résumé](https://sinaamareh.ir/resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/sina-amare-909987286/) &nbsp;·&nbsp; [Email](mailto:sinaamareh0263@gmail.com)
 
@@ -62,41 +62,22 @@ PremShop is built this way: more than 150 pull requests merged between October a
 </p>
 
 <table>
-  <thead>
-    <tr><th width="204" align="left">Project</th><th width="602" align="left">What it does</th></tr>
-  </thead>
   <tbody>
     <tr valign="top">
-      <td><b><a href="https://github.com/Sina-Amare/premshop">PremShop</a></b></td>
-      <td>My own online shop for digital subscriptions. Getting ready for launch.</td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/premshop">PremShop</a></b><br>My own online shop for digital subscriptions and gift cards, in Persian.</td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/ai-portfolio">Portfolio</a></b><br>My site. Its AI assistant answers questions about my work. <a href="https://sinaamareh.ir">sinaamareh.ir</a></td>
     </tr>
     <tr valign="top">
-      <td><b><a href="https://github.com/Sina-Amare/ai-portfolio">sinaamareh.ir</a></b></td>
-      <td>My portfolio. Its AI assistant answers questions about my work. <a href="https://sinaamareh.ir">Ask it</a></td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/scrape-gpt">ScrapeGPT</a></b><br>Turns web pages into clean tables. AI suggests what to extract, you approve.</td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/rubric-eval">RubricEval</a></b><br>Reviews code against a rubric and shows the evidence for every score.</td>
     </tr>
     <tr valign="top">
-      <td><b><a href="https://github.com/Sina-Amare/scrape-gpt">ScrapeGPT</a></b></td>
-      <td>Turns web pages into clean tables. AI suggests what to extract, you approve.</td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/aigram">Aigram</a></b><br>Your own Telegram, with an AI co-pilot beside every chat.</td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/promptamp">PromptAmp</a></b><br>Turns rough drafts into clear prompts, right in the browser. <a href="https://addons.mozilla.org/firefox/addon/promptamp-ai-prompt-enhancer/">Firefox add-on</a></td>
     </tr>
     <tr valign="top">
-      <td><b><a href="https://github.com/Sina-Amare/rubric-eval">RubricEval</a></b></td>
-      <td>Reviews code against a rubric and shows the evidence for every score.</td>
-    </tr>
-    <tr valign="top">
-      <td><b><a href="https://github.com/Sina-Amare/aigram">Aigram</a></b></td>
-      <td>Your own Telegram, with an AI co-pilot beside every chat.</td>
-    </tr>
-    <tr valign="top">
-      <td><b><a href="https://github.com/Sina-Amare/promptamp">PromptAmp</a></b></td>
-      <td>A browser extension that turns rough drafts into clear prompts. <a href="https://addons.mozilla.org/firefox/addon/promptamp-ai-prompt-enhancer/">Get it</a></td>
-    </tr>
-    <tr valign="top">
-      <td><b><a href="https://github.com/Sina-Amare/pooya-workshop">Pooya Workshop</a></b></td>
-      <td>A Persian website and admin panel for a cabinet maker. <a href="https://pooya-choob.vercel.app">Visit it</a></td>
-    </tr>
-    <tr valign="top">
-      <td><b>Two workplace agents</b></td>
-      <td>Private. Social feeds into sourced briefs, department data into reports. <a href="https://sinaamareh.ir/projects">Details</a></td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/pooya-workshop">Pooya Workshop</a></b><br>A Persian website and admin panel for a cabinet maker. <a href="https://pooya-choob.vercel.app">Live site</a></td>
+      <td width="50%"><b>Two workplace agents</b><br>Private. One sums up social media, the other reports on department data. <a href="https://sinaamareh.ir/projects">Details</a></td>
     </tr>
   </tbody>
 </table>
@@ -109,31 +90,31 @@ PremShop is built this way: more than 150 pull requests merged between October a
       <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-dark.svg">
       <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-phone-dark.svg">
-      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-phone-light.svg" width="100%" alt="Three things now, room for one more. A timeline drawn as branches. Finished: B.Sc. in Computer Science, 2020 to 2024, Django developer at Arnikup, 2024, and software developer at Dekamond, 2025. Running now: M.Sc. in Software Engineering, AI evaluation at Mercor, and my own business, PremShop. One branch is free for your project.">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-phone-light.svg" width="100%" alt="Three things now, room for one more. A timeline drawn as branches. Finished: B.Sc. in Computer Science, 2020 to 2024; Django developer at Arnikup, 2024; software developer at Dekamond, 2025. Running now: M.Sc. in Software Engineering, since 2025; AI evaluation at Mercor, since 2026; my own business, PremShop, since 2026. One branch is free for your project.">
     </picture>
   </a>
 </p>
 
 <table>
   <thead>
-    <tr><th width="204" align="left">Work</th><th width="602" align="left">My part</th></tr>
+    <tr><th width="27%" align="left">Work</th><th width="620" align="left">My part</th></tr>
   </thead>
   <tbody>
     <tr valign="top">
-      <td><b>PremShop</b>, 2026&nbsp;– now<br>Founder</td>
-      <td>A shop for digital subscriptions and gift cards, for customers in Iran. It is my own business end to end: idea, product, operations and code.</td>
+      <td><b>PremShop</b>, since&nbsp;2026<br>Founder</td>
+      <td>An online shop for digital subscriptions, getting ready for launch. I run it end to end: idea, product, operations and code.</td>
     </tr>
     <tr valign="top">
-      <td><b>Mercor</b>, Apr&nbsp;2026&nbsp;– now<br>AI training &amp; evaluation</td>
+      <td><b>Mercor</b>, since&nbsp;2026<br>AI evaluation</td>
       <td>I design tasks that strong AI models fail, each with a verified answer and a scoring rubric. Contract work, project by project.</td>
     </tr>
     <tr valign="top">
       <td><b>Dekamond</b>, 2025<br>Software developer</td>
-      <td>In six months, I built AI and automation features for Kaleri.ai and cut its LLM running costs by about 70%.</td>
+      <td>Six months. I built AI and automation features for Kaleri.ai and cut its LLM running costs by about 70%.</td>
     </tr>
     <tr valign="top">
       <td><b>Arnikup</b>, 2024<br>Django developer</td>
-      <td>In six months, including a two-month internship, I built REST APIs for a food delivery platform, as one of two backend developers in a team of five.</td>
+      <td>Six months, two of them as an intern. I built REST APIs for a food delivery platform, as one of two backend developers in a team of five.</td>
     </tr>
   </tbody>
 </table>
@@ -143,15 +124,15 @@ PremShop is built this way: more than 150 pull requests merged between October a
 
 <table>
   <thead>
-    <tr><th width="204" align="left">Education</th><th width="602" align="left">Details</th></tr>
+    <tr><th width="27%" align="left">Education</th><th width="620" align="left">Details</th></tr>
   </thead>
   <tbody>
     <tr valign="top">
-      <td><b>M.Sc.</b>, 2025&nbsp;– now</td>
+      <td><b>M.Sc.</b>, since&nbsp;2025</td>
       <td>Software Engineering, Islamic Azad University, Science and Research Branch</td>
     </tr>
     <tr valign="top">
-      <td><b>B.Sc.</b>, 2020&nbsp;– 2024</td>
+      <td><b>B.Sc.</b>, 2020&nbsp;–&#8288;&nbsp;2024</td>
       <td>Computer Science, University of Guilan</td>
     </tr>
     <tr valign="top">
@@ -165,7 +146,7 @@ PremShop is built this way: more than 150 pull requests merged between October a
 
 <table>
   <thead>
-    <tr><th width="204" align="left">Area</th><th width="602" align="left">Tools I use</th></tr>
+    <tr><th width="27%" align="left">Area</th><th width="620" align="left">Tools I use</th></tr>
   </thead>
   <tbody>
     <tr valign="top">
