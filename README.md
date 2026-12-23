@@ -9,7 +9,7 @@
   </a>
 </p>
 
-### I build with AI agents, and I answer for the result.
+### I build backend and AI products, and I answer for the result.
 
 I take products from an idea to something people can use: the data, the API, the AI, the interface, and the tests that hold it together. AI agents do much of the building, inside a process I run: a clear brief, an independent review, and proof before anything ships.
 
@@ -21,6 +21,46 @@ I take products from an idea to something people can use: the data, the API, the
 - **Open to new work.** I have time for backend and AI projects and roles, remote from Tehran (UTC+3:30).
 
 **[Portfolio](https://sinaamareh.ir)** &nbsp;·&nbsp; [Résumé](https://sinaamareh.ir/resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/sina-amare-909987286/) &nbsp;·&nbsp; [Email](mailto:sinaamareh0263@gmail.com)
+
+## Selected work
+
+<p>
+  <a href="https://sinaamareh.ir/projects">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-still.webp">
+      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-dark.webp">
+      <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-light.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-dark.webp">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp" width="100%" alt="Screens from eight projects, one after another: PremShop, sinaamareh.ir, For You, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
+    </picture>
+  </a>
+  <br><sub>Real product screens, some with sample content.</sub>
+</p>
+
+<table>
+  <tbody>
+    <tr valign="top">
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/premshop">PremShop</a></b><br>My own online shop for digital subscriptions and gift cards, in Persian.</td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/ai-portfolio">Portfolio</a></b><br>My site. Its AI assistant answers questions about my work. <a href="https://sinaamareh.ir">sinaamareh.ir</a></td>
+    </tr>
+    <tr valign="top">
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/for-you">For You</a></b><br>An encrypted love letter that plays like a short film, made from your own photos and words.</td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/scrape-gpt">ScrapeGPT</a></b><br>Turns web pages into clean tables. AI suggests what to extract, you approve.</td>
+    </tr>
+    <tr valign="top">
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/rubric-eval">RubricEval</a></b><br>Reviews code against a rubric and shows the evidence for every score.</td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/aigram">Aigram</a></b><br>Your own Telegram, with an AI co-pilot beside every chat.</td>
+    </tr>
+    <tr valign="top">
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/promptamp">PromptAmp</a></b><br>Turns rough drafts into clear prompts, right in the browser. <a href="https://addons.mozilla.org/firefox/addon/promptamp-ai-prompt-enhancer/">Firefox add-on</a></td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/pooya-workshop">Pooya Workshop</a></b><br>A Persian website and admin panel for a cabinet maker. <a href="https://pooya-choob.vercel.app">Live site</a></td>
+    </tr>
+    <tr valign="top">
+      <td colspan="2"><b>Two workplace agents</b><br>Private. One sums up social media, the other reports on department data. <a href="https://sinaamareh.ir/projects">Details</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## How I work
 
@@ -44,46 +84,6 @@ I take products from an idea to something people can use: the data, the API, the
 PremShop is built this way: more than 150 pull requests merged between October and December 2026, [every one with green checks](https://github.com/Sina-Amare/premshop/pulls?q=is%3Apr+is%3Amerged).
 
 **[The whole workflow, step by step](https://github.com/Sina-Amare/Sina-Amare/blob/main/WORKFLOW.md)**
-
-## Selected work
-
-<p>
-  <a href="https://sinaamareh.ir/projects">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce) and (min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-still.webp">
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-still.webp">
-      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-dark.webp">
-      <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-light.webp">
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-dark.webp">
-      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp" width="100%" alt="Screens from eight projects, one after another: PremShop, sinaamareh.ir, For You, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
-    </picture>
-  </a>
-  <br><sub>Real product screens, with sample content in Aigram and For You, and a saved example in PromptAmp.</sub>
-</p>
-
-<table>
-  <tbody>
-    <tr valign="top">
-      <td width="50%"><b><a href="https://github.com/Sina-Amare/premshop">PremShop</a></b><br>My own online shop for digital subscriptions and gift cards, in Persian.</td>
-      <td width="50%"><b><a href="https://github.com/Sina-Amare/ai-portfolio">Portfolio</a></b><br>My site. Its AI assistant answers questions about my work. <a href="https://sinaamareh.ir">sinaamareh.ir</a></td>
-    </tr>
-    <tr valign="top">
-      <td width="50%"><b><a href="https://github.com/Sina-Amare/for-you">For You</a></b><br>An encrypted love letter that plays like a short film. Only one answer opens it.</td>
-      <td width="50%"><b><a href="https://github.com/Sina-Amare/scrape-gpt">ScrapeGPT</a></b><br>Turns web pages into clean tables. AI suggests what to extract, you approve.</td>
-    </tr>
-    <tr valign="top">
-      <td width="50%"><b><a href="https://github.com/Sina-Amare/rubric-eval">RubricEval</a></b><br>Reviews code against a rubric and shows the evidence for every score.</td>
-      <td width="50%"><b><a href="https://github.com/Sina-Amare/aigram">Aigram</a></b><br>Your own Telegram, with an AI co-pilot beside every chat.</td>
-    </tr>
-    <tr valign="top">
-      <td width="50%"><b><a href="https://github.com/Sina-Amare/promptamp">PromptAmp</a></b><br>Turns rough drafts into clear prompts, right in the browser. <a href="https://addons.mozilla.org/firefox/addon/promptamp-ai-prompt-enhancer/">Firefox add-on</a></td>
-      <td width="50%"><b><a href="https://github.com/Sina-Amare/pooya-workshop">Pooya Workshop</a></b><br>A Persian website and admin panel for a cabinet maker. <a href="https://pooya-choob.vercel.app">Live site</a></td>
-    </tr>
-    <tr valign="top">
-      <td colspan="2"><b>Two workplace agents</b><br>Private. One sums up social media, the other reports on department data. <a href="https://sinaamareh.ir/projects">Details</a></td>
-    </tr>
-  </tbody>
-</table>
 
 ## Experience
 
