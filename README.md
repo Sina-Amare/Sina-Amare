@@ -77,7 +77,7 @@ A browser extension that turns a rough draft into an engineered prompt inside an
 ### Also
 
 - Two private workplace agents, designed and built end to end: one turns social feeds into source-linked briefs, the other turns department data into reports a manager can correct. [How they work](https://sinaamareh.ir/projects)
-- [Pooya Choob](https://github.com/Sina-Amare/pooya-workshop), a Persian portfolio site with its own admin panel for a cabinet-making workshop. [Live site](https://pooya-choob.vercel.app)
+- [Pooya Workshop](https://github.com/Sina-Amare/pooya-workshop), a Persian portfolio site with its own admin panel for a cabinet maker. [Live site](https://pooya-choob.vercel.app)
 
 ## How I build
 
