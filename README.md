@@ -30,7 +30,7 @@ A Persian online shop for digital subscriptions, built to handle real money and 
 
 My portfolio is a RAG chatbot that answers from my real CV and projects, in English and Persian. It fails over across three providers, refuses off-topic questions without calling an LLM, and is tested against 174 adversarial prompts. [Ask it something.](https://sinaamareh.ir)
 
-`Next.js` `TypeScript` `Vercel AI SDK` `Gemini` `Groq`
+`Next.js` `TypeScript` `Vercel AI SDK` `Gemini` `Groq`
 
 <br clear="right">
 
@@ -70,7 +70,7 @@ Your own Telegram account as a self-hosted, installable messenger, with an AI co
 
 A browser extension that turns a rough draft into an engineered prompt inside any text field, with your own API key. No backend, no telemetry. [Live on Firefox Add-ons.](https://addons.mozilla.org/firefox/addon/promptamp-ai-prompt-enhancer/)
 
-`TypeScript` `WXT` `Manifest V3`
+`TypeScript` `WXT` `Manifest V3`
 
 <br clear="right">
 
