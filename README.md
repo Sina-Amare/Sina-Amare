@@ -13,7 +13,12 @@
 
 I take products from an idea to something people can use: the data, the API, the AI, the interface, and the tests that hold it together. AI agents do much of the building, inside a process I run: a clear brief, an independent review, and proof before anything ships.
 
-I evaluate frontier AI models at Mercor, build PremShop, and study for an M.Sc. in Software Engineering. **I'm open to backend and AI engineering roles**, remote from Tehran (UTC+3:30).
+#### What I'm doing now
+
+- **AI evaluation at Mercor.** Project by project, I find where strong AI models still fail.
+- **My own business, PremShop.** Digital subscriptions. I built it from zero and run all of it. Launch is next.
+- **M.Sc. in Software Engineering.** In progress since 2025.
+- **Open to new work.** I have time for backend and AI projects and roles, remote from Tehran (UTC+3:30).
 
 **[Portfolio](https://sinaamareh.ir)** &nbsp;·&nbsp; [Résumé](https://sinaamareh.ir/resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/sina-amare-909987286/) &nbsp;·&nbsp; [Email](mailto:sinaamareh0263@gmail.com)
 
@@ -36,7 +41,7 @@ I evaluate frontier AI models at Mercor, build PremShop, and study for an M.Sc. 
 - **Risky changes wait for me.** When money, sign-in or personal data is involved, I read the review first.
 - **Mistakes become rules.** What goes wrong once becomes a rule, or better, an automatic check.
 
-I build PremShop this way: more than 150 pull requests merged between October and December 2026, [every one with green checks](https://github.com/Sina-Amare/premshop/pulls?q=is%3Apr+is%3Amerged).
+PremShop is built this way: more than 150 pull requests merged between October and December 2026, [every one with green checks](https://github.com/Sina-Amare/premshop/pulls?q=is%3Apr+is%3Amerged).
 
 **[The whole workflow, step by step](https://github.com/Sina-Amare/Sina-Amare/blob/main/WORKFLOW.md)**
 
@@ -50,47 +55,125 @@ I build PremShop this way: more than 150 pull requests merged between October an
       <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-dark.webp">
       <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-light.webp">
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-dark.webp">
-      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp" width="100%" alt="Screens from seven projects, one after another: PremShop, sinaamareh.ir, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp" width="100%" alt="Screens from eight projects, one after another: PremShop, sinaamareh.ir, For You, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
     </picture>
   </a>
-  <br><sub>Real product screens, with sample data in Aigram and a saved example in PromptAmp.</sub>
+  <br><sub>Real product screens, with sample content in Aigram and For You, and a saved example in PromptAmp.</sub>
 </p>
 
-- **[PremShop](https://github.com/Sina-Amare/premshop)**: an online shop for digital subscriptions, in Persian. Getting ready for launch.
-- **[sinaamareh.ir](https://github.com/Sina-Amare/ai-portfolio)**: my portfolio, with an AI assistant that answers questions about my work. [Ask it](https://sinaamareh.ir)
-- **[ScrapeGPT](https://github.com/Sina-Amare/scrape-gpt)**: turns web pages into clean tables. AI suggests what to extract, you approve it.
-- **[RubricEval](https://github.com/Sina-Amare/rubric-eval)**: reviews code against a rubric and shows the evidence behind every score.
-- **[Aigram](https://github.com/Sina-Amare/aigram)**: your own Telegram, with an AI co-pilot beside every chat.
-- **[PromptAmp](https://github.com/Sina-Amare/promptamp)**: a browser extension that turns a rough draft into a clear prompt. [Firefox add-on](https://addons.mozilla.org/firefox/addon/promptamp-ai-prompt-enhancer/)
-- **[Pooya Workshop](https://github.com/Sina-Amare/pooya-workshop)**: a Persian website and admin panel for a cabinet maker. [Live site](https://pooya-choob.vercel.app)
-
-I also built two private workplace agents: one turns social feeds into short briefs with sources, the other turns department data into reports. [Read about them](https://sinaamareh.ir/projects)
+<table>
+  <tbody>
+    <tr valign="top">
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/premshop">PremShop</a></b><br>My own online shop for digital subscriptions and gift cards, in Persian.</td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/ai-portfolio">Portfolio</a></b><br>My site. Its AI assistant answers questions about my work. <a href="https://sinaamareh.ir">sinaamareh.ir</a></td>
+    </tr>
+    <tr valign="top">
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/for-you">For You</a></b><br>An encrypted love letter that plays like a short film. Only one answer opens it.</td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/scrape-gpt">ScrapeGPT</a></b><br>Turns web pages into clean tables. AI suggests what to extract, you approve.</td>
+    </tr>
+    <tr valign="top">
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/rubric-eval">RubricEval</a></b><br>Reviews code against a rubric and shows the evidence for every score.</td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/aigram">Aigram</a></b><br>Your own Telegram, with an AI co-pilot beside every chat.</td>
+    </tr>
+    <tr valign="top">
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/promptamp">PromptAmp</a></b><br>Turns rough drafts into clear prompts, right in the browser. <a href="https://addons.mozilla.org/firefox/addon/promptamp-ai-prompt-enhancer/">Firefox add-on</a></td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/pooya-workshop">Pooya Workshop</a></b><br>A Persian website and admin panel for a cabinet maker. <a href="https://pooya-choob.vercel.app">Live site</a></td>
+    </tr>
+    <tr valign="top">
+      <td colspan="2"><b>Two workplace agents</b><br>Private. One sums up social media, the other reports on department data. <a href="https://sinaamareh.ir/projects">Details</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Experience
 
-**Mercor** · AI Training & Evaluation, contract · Apr 2026 – present<br>
-I design tasks that strong AI models fail, each with a verified answer and a scoring rubric.
+<p>
+  <a href="https://sinaamareh.ir/resume.pdf">
+    <picture>
+      <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-dark.svg">
+      <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-phone-dark.svg">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/experience-phone-light.svg" width="100%" alt="Three things now, room for one more. A timeline drawn as branches. Finished: B.Sc. in Computer Science, 2020 to 2024; Django developer at Arnikup, 2024; software developer at Dekamond, 2025. Running now: M.Sc. in Software Engineering, since 2025; AI evaluation at Mercor, since 2026; my own business, PremShop, since 2026. One branch is free for your project.">
+    </picture>
+  </a>
+</p>
 
-**Dekamond** · Software Developer · 2025, 6&nbsp;months<br>
-I built AI and automation features for Kaleri.ai and cut its LLM running costs by about 70%.
+<table>
+  <thead>
+    <tr><th width="27%" align="left">Work</th><th width="700" align="left">My part</th></tr>
+  </thead>
+  <tbody>
+    <tr valign="top">
+      <td><b>PremShop</b>, since&nbsp;2026<br>Founder</td>
+      <td>An online shop for digital subscriptions, getting ready for launch. I run it end to end: idea, product, operations and code.</td>
+    </tr>
+    <tr valign="top">
+      <td><b>Mercor</b>, since&nbsp;2026<br>AI evaluation</td>
+      <td>I design tasks that strong AI models fail, each with a verified answer and a scoring rubric. Contract work, project by project.</td>
+    </tr>
+    <tr valign="top">
+      <td><b>Dekamond</b>, 2025<br>Software developer</td>
+      <td>Six months as the team's all-rounder: Python scripts, scraping pipelines, business automation and internal tools. I also built AI features for Kaleri.ai and cut its LLM running costs by about 70%.</td>
+    </tr>
+    <tr valign="top">
+      <td><b>Arnikup</b>, 2024<br>Django developer</td>
+      <td>Six months, two of them as an intern. I built REST APIs, data models and background jobs for a food delivery platform, as one of two backend developers in a team of five.</td>
+    </tr>
+  </tbody>
+</table>
 
 > "Never had to explain something twice. Never came back empty-handed. Your biggest strength? Being a problem solver."<br>
 > My employer at Dekamond
 
-**Arnikup** · Django Developer · 2024, 6&nbsp;months, 2 of them as an intern<br>
-I built REST APIs for a food-delivery platform, as one of two backend developers in a team of five.
-
-**Education**<br>
-M.Sc. Software Engineering, Islamic Azad University, Science and Research Branch, 2025 – present<br>
-B.Sc. Computer Science, University of Guilan, 2020 – 2024
+<table>
+  <thead>
+    <tr><th width="27%" align="left">Education</th><th width="700" align="left">Details</th></tr>
+  </thead>
+  <tbody>
+    <tr valign="top">
+      <td><b>M.Sc.</b>, since&nbsp;2025</td>
+      <td>Software Engineering, Islamic Azad University, Science and Research Branch</td>
+    </tr>
+    <tr valign="top">
+      <td><b>B.Sc.</b>, 2020&nbsp;–&#8288;&nbsp;2024</td>
+      <td>Computer Science, University of Guilan</td>
+    </tr>
+    <tr valign="top">
+      <td><b>Award</b>, 2023</td>
+      <td>2nd place, team Python competition, University of Guilan</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Stack
 
-**Backend** &nbsp; Python, FastAPI, Django, PostgreSQL, Redis, Celery<br>
-**AI** &nbsp; RAG, LangGraph, MCP, LLM evaluation<br>
-**Coding agents** &nbsp; Claude Code, Codex, Cursor, Antigravity<br>
-**Frontend** &nbsp; TypeScript, React, Next.js<br>
-**Testing and delivery** &nbsp; pytest, Playwright, Docker, Linux, GitHub Actions
+<table>
+  <thead>
+    <tr><th width="27%" align="left">Area</th><th width="700" align="left">Tools I use</th></tr>
+  </thead>
+  <tbody>
+    <tr valign="top">
+      <td><b>Backend</b></td>
+      <td>Python, FastAPI, Django, PostgreSQL, Redis, Celery</td>
+    </tr>
+    <tr valign="top">
+      <td><b>AI</b></td>
+      <td>RAG, LangGraph, MCP, LLM evaluation</td>
+    </tr>
+    <tr valign="top">
+      <td><b>Coding agents</b></td>
+      <td>Claude Code, Codex, Cursor, Antigravity</td>
+    </tr>
+    <tr valign="top">
+      <td><b>Frontend</b></td>
+      <td>TypeScript, React, Next.js</td>
+    </tr>
+    <tr valign="top">
+      <td><b>Testing and delivery</b></td>
+      <td>pytest, Playwright, Docker, Linux, GitHub Actions</td>
+    </tr>
+  </tbody>
+</table>
 
 <br>
 
@@ -100,7 +183,7 @@ B.Sc. Computer Science, University of Guilan, 2020 – 2024
       <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-dark.svg">
       <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-phone-dark.svg">
-      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-phone-light.svg" width="100%" alt="Open to backend and AI roles. Email sinaamareh0263@gmail.com. Remote from Tehran, UTC+3:30.">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/contact-phone-light.svg" width="100%" alt="Open to backend and AI work. Email sinaamareh0263@gmail.com. Remote from Tehran, UTC+3:30.">
     </picture>
   </a>
 </p>
