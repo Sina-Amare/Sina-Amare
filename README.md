@@ -97,7 +97,7 @@ PremShop is built this way: more than 150 pull requests merged between October a
 
 <table>
   <thead>
-    <tr><th width="27%" align="left">Work</th><th width="620" align="left">My part</th></tr>
+    <tr><th width="27%" align="left">Work</th><th width="700" align="left">My part</th></tr>
   </thead>
   <tbody>
     <tr valign="top">
@@ -124,7 +124,7 @@ PremShop is built this way: more than 150 pull requests merged between October a
 
 <table>
   <thead>
-    <tr><th width="27%" align="left">Education</th><th width="620" align="left">Details</th></tr>
+    <tr><th width="27%" align="left">Education</th><th width="700" align="left">Details</th></tr>
   </thead>
   <tbody>
     <tr valign="top">
@@ -146,7 +146,7 @@ PremShop is built this way: more than 150 pull requests merged between October a
 
 <table>
   <thead>
-    <tr><th width="27%" align="left">Area</th><th width="620" align="left">Tools I use</th></tr>
+    <tr><th width="27%" align="left">Area</th><th width="700" align="left">Tools I use</th></tr>
   </thead>
   <tbody>
     <tr valign="top">
