@@ -9,9 +9,9 @@
   </a>
 </p>
 
-### I build with AI agents, and I answer for every line.
+### I build with AI agents, and I answer for the result.
 
-I take products from an idea to something people can use: the data, the API, the AI, the interface, and the tests that hold it together. AI coding agents are part of how I work, and I'm happy to say so. What makes the result professional is the process around them: a clear brief, an independent review, and proof before anything ships.
+I take products from an idea to something people can use: the data, the API, the AI, the interface, and the tests that hold it together. AI agents do much of the building, inside a process I run: a clear brief, an independent review, and proof before anything ships.
 
 I evaluate frontier AI models at Mercor, build PremShop, and study for an M.Sc. in Software Engineering. **I'm open to backend and AI engineering roles**, remote from Tehran (UTC+3:30).
 
@@ -25,15 +25,15 @@ I evaluate frontier AI models at Mercor, build PremShop, and study for an M.Sc. 
       <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-dark.svg">
       <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-phone-dark.svg">
-      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-phone-light.svg" width="100%" alt="One example change, from brief to merge. I approve the brief. An agent builds it on its own branch, tests first. Automatic checks pass. A second agent finds a fault, the fault is fixed and proven, and the change merges.">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/workflow-phone-light.svg" width="100%" alt="One example change, from brief to merge. I approve the brief. An agent builds it on its own branch, tests first, and automatic checks run. A second agent finds a fault, so it is fixed and every check runs again. The change touches payments, so it waits until I have read the review, and then it merges.">
     </picture>
   </a>
 </p>
 
-- **I decide, agents build.** Work starts with a short written brief and my go.
-- **Nobody reviews their own work.** A second agent, with no part in the build, tries to break it.
-- **Proof, not promises.** Done means green checks on the exact commit, and a result I can see working.
-- **More risk, more care.** Anything near money, sign-in or personal data waits until I have read the review.
+- **I decide, agents build.** Work starts with a short written brief and my go-ahead.
+- **No builder signs off its own code.** Beyond small edits, a separate agent reads it and tries to break it.
+- **Done means proven.** Green checks on the exact commit, and a result I can see working.
+- **Risky changes wait for me.** When money, sign-in or personal data is involved, I read the review first.
 - **Mistakes become rules.** What goes wrong once becomes a rule, or better, an automatic check.
 
 I build PremShop this way: more than 150 pull requests merged between October and December 2026, [every one with green checks](https://github.com/Sina-Amare/premshop/pulls?q=is%3Apr+is%3Amerged).
@@ -53,6 +53,7 @@ I build PremShop this way: more than 150 pull requests merged between October an
       <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp" width="100%" alt="Screens from seven projects, one after another: PremShop, sinaamareh.ir, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
     </picture>
   </a>
+  <br><sub>Real product screens. Aigram's chat is made up.</sub>
 </p>
 
 - **[PremShop](https://github.com/Sina-Amare/premshop)**: an online shop for digital subscriptions, in Persian. Getting ready for launch.
@@ -63,7 +64,7 @@ I build PremShop this way: more than 150 pull requests merged between October an
 - **[PromptAmp](https://github.com/Sina-Amare/promptamp)**: a browser extension that turns a rough draft into a clear prompt. [Firefox add-on](https://addons.mozilla.org/firefox/addon/promptamp-ai-prompt-enhancer/)
 - **[Pooya Workshop](https://github.com/Sina-Amare/pooya-workshop)**: a Persian website and admin panel for a cabinet maker. [Live site](https://pooya-choob.vercel.app)
 
-I also built two private workplace agents: one turns social feeds into sourced briefs, the other turns department data into reports. [Read about them](https://sinaamareh.ir/projects)
+I also built two private workplace agents: one turns social feeds into short briefs with sources, the other turns department data into reports. [Read about them](https://sinaamareh.ir/projects)
 
 ## Experience
 
@@ -76,8 +77,8 @@ I built AI and automation features for Kaleri.ai and cut its LLM running costs b
 > "Never had to explain something twice. Never came back empty-handed. Your biggest strength? Being a problem solver."<br>
 > My employer at Dekamond
 
-**Arnikup** · Django Developer · 2024, 6&nbsp;months<br>
-I built the APIs behind a food-delivery platform, in a team of five.
+**Arnikup** · Django Developer · 2024, 6&nbsp;months, 2 of them as an intern<br>
+I built REST APIs for a food-delivery platform, as one of two backend developers in a team of five.
 
 **Education**<br>
 M.Sc. Software Engineering, Islamic Azad University, Science and Research Branch, 2025 – present<br>
