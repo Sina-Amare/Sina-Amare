@@ -60,6 +60,6 @@ A rule is added only after something has really gone wrong, and it becomes an au
 
 ## Where I use it
 
-I build [PremShop](https://github.com/Sina-Amare/premshop) this way. It is a shop built to handle payments and other people's account details, and it has not launched yet. Between October and December 2026 it merged more than 150 pull requests, [every one with green checks](https://github.com/Sina-Amare/premshop/pulls?q=is%3Apr+is%3Amerged). Its main branch refuses a merge while a required check is red, and that includes mine.
+My own business, [PremShop](https://github.com/Sina-Amare/premshop), is built this way. It is an online shop built to handle payments and other people's account details, and it is getting ready for launch. Between October and December 2026 it merged more than 150 pull requests, [every one with green checks](https://github.com/Sina-Amare/premshop/pulls?q=is%3Apr+is%3Amerged). Its main branch refuses a merge while a required check is red, and that includes mine.
 
 [Back to my profile](https://github.com/Sina-Amare)
