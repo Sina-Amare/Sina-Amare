@@ -27,12 +27,14 @@ I take products from an idea to something people can use: the data, the API, the
 <p>
   <a href="https://sinaamareh.ir/projects">
     <picture>
-      <source media="(prefers-reduced-motion: reduce) and (min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-still.webp">
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce) and (min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-still.webp">
+      <source media="(prefers-reduced-motion: reduce) and (min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-still-light.webp">
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-still-light.webp">
       <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-dark.webp">
       <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-light.webp">
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-dark.webp">
-      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp" width="100%" alt="Screens from eight projects, one after another: PremShop, sinaamareh.ir, For You, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp" width="100%" alt="Screens from eight projects: PremShop, sinaamareh.ir, For You, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
     </picture>
   </a>
   <br><sub>Real product screens, some with sample content.</sub>
