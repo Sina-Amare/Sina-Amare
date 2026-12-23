@@ -55,10 +55,10 @@ PremShop is built this way: more than 150 pull requests merged between October a
       <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-dark.webp">
       <source media="(min-width: 900px)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-light.webp">
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-dark.webp">
-      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp" width="100%" alt="Screens from seven projects, one after another: PremShop, sinaamareh.ir, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
+      <img src="https://raw.githubusercontent.com/Sina-Amare/Sina-Amare/main/assets/work-phone-light.webp" width="100%" alt="Screens from eight projects, one after another: PremShop, sinaamareh.ir, For You, ScrapeGPT, RubricEval, Aigram, PromptAmp and Pooya Workshop">
     </picture>
   </a>
-  <br><sub>Real product screens, with sample data in Aigram.</sub>
+  <br><sub>Real product screens, with sample content in Aigram and For You.</sub>
 </p>
 
 <table>
@@ -68,16 +68,19 @@ PremShop is built this way: more than 150 pull requests merged between October a
       <td width="50%"><b><a href="https://github.com/Sina-Amare/ai-portfolio">Portfolio</a></b><br>My site. Its AI assistant answers questions about my work. <a href="https://sinaamareh.ir">sinaamareh.ir</a></td>
     </tr>
     <tr valign="top">
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/for-you">For You</a></b><br>An encrypted love letter that plays like a short film. Only one answer opens it.</td>
       <td width="50%"><b><a href="https://github.com/Sina-Amare/scrape-gpt">ScrapeGPT</a></b><br>Turns web pages into clean tables. AI suggests what to extract, you approve.</td>
+    </tr>
+    <tr valign="top">
       <td width="50%"><b><a href="https://github.com/Sina-Amare/rubric-eval">RubricEval</a></b><br>Reviews code against a rubric and shows the evidence for every score.</td>
-    </tr>
-    <tr valign="top">
       <td width="50%"><b><a href="https://github.com/Sina-Amare/aigram">Aigram</a></b><br>Your own Telegram, with an AI co-pilot beside every chat.</td>
-      <td width="50%"><b><a href="https://github.com/Sina-Amare/promptamp">PromptAmp</a></b><br>Turns rough drafts into clear prompts, right in the browser. <a href="https://addons.mozilla.org/firefox/addon/promptamp-ai-prompt-enhancer/">Firefox add-on</a></td>
     </tr>
     <tr valign="top">
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/promptamp">PromptAmp</a></b><br>Turns rough drafts into clear prompts, right in the browser. <a href="https://addons.mozilla.org/firefox/addon/promptamp-ai-prompt-enhancer/">Firefox add-on</a></td>
       <td width="50%"><b><a href="https://github.com/Sina-Amare/pooya-workshop">Pooya Workshop</a></b><br>A Persian website and admin panel for a cabinet maker. <a href="https://pooya-choob.vercel.app">Live site</a></td>
-      <td width="50%"><b>Two workplace agents</b><br>Private. One sums up social media, the other reports on department data. <a href="https://sinaamareh.ir/projects">Details</a></td>
+    </tr>
+    <tr valign="top">
+      <td colspan="2"><b>Two workplace agents</b><br>Private. One sums up social media, the other reports on department data. <a href="https://sinaamareh.ir/projects">Details</a></td>
     </tr>
   </tbody>
 </table>
@@ -110,11 +113,11 @@ PremShop is built this way: more than 150 pull requests merged between October a
     </tr>
     <tr valign="top">
       <td><b>Dekamond</b>, 2025<br>Software developer</td>
-      <td>Six months. I built AI and automation features for Kaleri.ai and cut its LLM running costs by about 70%.</td>
+      <td>Six months as the team's all-rounder: Python scripts, scraping pipelines, business automation and internal tools. I also built AI features for Kaleri.ai and cut its LLM running costs by about 70%.</td>
     </tr>
     <tr valign="top">
       <td><b>Arnikup</b>, 2024<br>Django developer</td>
-      <td>Six months, two of them as an intern. I built REST APIs for a food delivery platform, as one of two backend developers in a team of five.</td>
+      <td>Six months, two of them as an intern. I built REST APIs, data models and background jobs for a food delivery platform, as one of two backend developers in a team of five.</td>
     </tr>
   </tbody>
 </table>
