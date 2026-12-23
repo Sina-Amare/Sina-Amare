@@ -42,9 +42,9 @@ A finding from the review:
 | **Where** | The code that handles the provider's payment report. |
 | **How** | The provider repeats the report after a timeout, and nothing records that the receipt has gone out. The retry test promised in the brief was never written. |
 | **Cost** | The buyer gets two receipts for one payment. |
-| **Smallest fix** | Write the missing test, record the receipt with the payment, and skip it when it is already there. |
+| **Smallest fix** | Write the missing test. Record the receipt with the payment, and send nothing if one is already recorded. |
 
-The example is invented. The format is the one I use. For a real one, see [this pull request](https://github.com/Sina-Amare/premshop/pull/59): four review findings I chose to fix, each in its own commit.
+The example is invented. The format is the one I use. For a real one, see [this pull request](https://github.com/Sina-Amare/premshop/pull/59): four review findings I chose to fix, one commit each, then four more commits after a follow-up audit.
 
 ## Rules that earned their place
 
