@@ -20,7 +20,7 @@ I take products from an idea to something people can use: the data, the API, the
 
 #### What I'm doing now
 
-- **AI evaluation at Mercor.** Project by project, I find where strong AI models still fail.
+- **AI evaluation at Mercor.** On contract, I find where strong AI models still fail.
 - **My own business, [PremShop](https://premshop.ir).** Digital subscriptions and gift cards. I built it from zero, launched it, and run all of it.
 - **M.Sc. in Software Engineering.** In progress since 2025.
 - **Open to new work.** I have time for backend and AI projects and roles, remote from Tehran (UTC+3:30).
@@ -117,7 +117,7 @@ PremShop is built this way: more than 150 pull requests merged between October a
     </tr>
     <tr valign="top">
       <td><b>Mercor</b>, since&nbsp;2026<br>AI evaluation</td>
-      <td>I design tasks that strong AI models fail, each with a verified answer and a scoring rubric. Contract work, project by project.</td>
+      <td>I design tasks that strong AI models fail, each with a verified answer and a scoring rubric. Contract work, remote.</td>
     </tr>
     <tr valign="top">
       <td><b>Dekamond</b>, 2025<br>Software developer</td>
