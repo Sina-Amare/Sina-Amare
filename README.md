@@ -21,7 +21,7 @@ I take products from an idea to something people can use: the data, the API, the
 #### What I'm doing now
 
 - **AI evaluation at Mercor.** Project by project, I find where strong AI models still fail.
-- **My own business, PremShop.** Digital subscriptions. I built it from zero and run all of it. Launch is next.
+- **My own business, [PremShop](https://premshop.ir).** Digital subscriptions and gift cards. I built it from zero, launched it, and run all of it.
 - **M.Sc. in Software Engineering.** In progress since 2025.
 - **Open to new work.** I have time for backend and AI projects and roles, remote from Tehran (UTC+3:30).
 
@@ -47,7 +47,7 @@ I take products from an idea to something people can use: the data, the API, the
 <table>
   <tbody>
     <tr valign="top">
-      <td width="50%"><b><a href="https://github.com/Sina-Amare/premshop">PremShop</a></b><br>My own online shop for digital subscriptions and gift cards, in Persian.</td>
+      <td width="50%"><b><a href="https://github.com/Sina-Amare/premshop">PremShop</a></b><br>My own online shop for digital subscriptions and gift cards, in Persian. <a href="https://premshop.ir">premshop.ir</a></td>
       <td width="50%"><b><a href="https://github.com/Sina-Amare/ai-portfolio">Portfolio</a></b><br>My site. Its AI assistant answers questions about my work. <a href="https://sinaamareh.ir">sinaamareh.ir</a></td>
     </tr>
     <tr valign="top">
@@ -63,7 +63,7 @@ I take products from an idea to something people can use: the data, the API, the
       <td width="50%"><b><a href="https://github.com/Sina-Amare/pooya-workshop">Pooya Workshop</a></b><br>A Persian website and admin panel for a cabinet maker. <a href="https://pooya-choob.vercel.app">Live site</a></td>
     </tr>
     <tr valign="top">
-      <td colspan="2"><b>Two workplace agents</b><br>Private. One sums up social media, the other reports on department data. <a href="https://sinaamareh.ir/projects">Details</a></td>
+      <td colspan="2"><b>Two workplace agents</b><br>Private. One analyzes every department against predefined business criteria, the other sums up social media for a team. <a href="https://sinaamareh.ir/projects">Details</a></td>
     </tr>
   </tbody>
 </table>
@@ -113,7 +113,7 @@ PremShop is built this way: more than 150 pull requests merged between October a
   <tbody>
     <tr valign="top">
       <td><b>PremShop</b>, since&nbsp;2026<br>Founder</td>
-      <td>An online shop for digital subscriptions, getting ready for launch. I run it end to end: idea, product, operations and code.</td>
+      <td>An online shop for digital subscriptions, live at <a href="https://premshop.ir">premshop.ir</a>. I run it end to end: idea, product, operations and code.</td>
     </tr>
     <tr valign="top">
       <td><b>Mercor</b>, since&nbsp;2026<br>AI evaluation</td>
